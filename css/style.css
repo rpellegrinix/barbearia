@@ -1,0 +1,56 @@
+
+
+#home {
+  height: 100vh;
+  background-image: url('/img/fundo.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  
+}
+
+#home .container {
+  background-color: rgba(0, 0, 0, 0.5); 
+  padding: 20px; 
+  border-radius: 5px;
+  display: inline-block; 
+}
+
+#sobre {
+  height: 100vh;
+  
+  
+}
+
+#servicos {
+  background: linear-gradient(to bottom, rgba(0,0,0,1.0), #b8860b);
+}
+
+
+#depoimentos {
+  background: linear-gradient(
+    to bottom,
+    #b8860b 0%,
+    #5c4305 100%
+  );
+
+  
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 1.0); 
+}
+
+#contato {
+  background: linear-gradient(
+    to bottom,
+    #5c4305 0%,  
+    #000000 100%  
+  );
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 1.0); 
+}
+
+@media (max-width: 768px) {
+  #contato img.position-absolute {
+    display: none;
+  }
+}
